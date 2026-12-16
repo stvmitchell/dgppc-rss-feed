@@ -1,0 +1,19 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>DGPPC News</title>
+    <link>https://medicine.unimelb.edu.au/school-structure/general-practice-and-primary-care</link>
+    <description>News, announcements and achievements from the University of Melbourne Department of General Practice and Primary Care.</description>
+    <language>en-au</language>
+
+    <item>
+      <title>Link-me+ wins the Australian Rotary Health Mental Health Impact award</title>
+      <link>https://medicine.unimelb.edu.au/school-structure/general-practice-and-primary-care/newsletter/gp-newsletter/newsletter-issue-4-2026</link>
+      <guid isPermaLink="false">dgppc-link-me-award-2026</guid>
+      <description>Congratulations to the Link-me+ team on receiving the Australian Rotary Health Mental Health Impact award.</description>
+    </item>
+
+  </channel>
+</rss>
